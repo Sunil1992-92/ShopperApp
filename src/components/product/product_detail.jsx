@@ -136,7 +136,7 @@ export function Product_Detail(){
             {
                 filteredProduct.length > 0 ?(
                     filteredProduct.map(item=>
-                    <div className="card" key={item.id} style={{width:'350px', height:'450px'}}>
+                    <div classNddame="card" key={item.id} style={{width:'350px', height:'450px'}}>
                         <img src={item.thumbnail} className="card-img-top" width={90} height={150}/>
                         <div className="card-header d-flex justify-content-between">
                             <div>
@@ -176,7 +176,7 @@ export function Product_Detail(){
                             <span className="fs-5">we could not find items</span>
                         </div>
                         <div>
-                            <img className="img-fluid" src=".\public\image\pagenotfound.jfif" width={400} height={400} />
+                            <img className="img-fluid" src="/image/pagenotfound.jfif" width={400} height={400} />
                         </div>
                         
                     </div>

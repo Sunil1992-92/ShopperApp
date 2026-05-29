@@ -84,6 +84,7 @@ export function Admin_Login(props){
     
     return(
         <div>
+            
             <form onSubmit={formik.handleSubmit} className={`p-4 ${props.width}`}>
                 <dl>
                     <dt>Admin ID</dt>

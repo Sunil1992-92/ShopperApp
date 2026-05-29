@@ -116,7 +116,7 @@ export function ProductDetailAdmin({product,preview}) {
                         </div>
                         <div className="card-footer">
                             <Link to={`/customer-dashboard/admin-dashboard/edit-product/${item.id}`} className="btn btn-warning bi bi-pen-fill"></Link>
-                            <button className="btn btn-danger mx-2 bi bi-trash-fill"></button>
+                            <Link to={`/customer-dashboard/admin-dashboard/delete-product/${item.id}`} className="btn btn-danger mx-2 bi bi-trash-fill"></Link>
                             
 
                         </div>

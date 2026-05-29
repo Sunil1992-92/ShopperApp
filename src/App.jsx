@@ -10,8 +10,11 @@ function App() {
           <div>
             <span className="bi bi-bag-fill text-primary fs-3 fw-bold"> I-Shop</span>
           </div> 
+          <div>
+          <span className="fs-3 fw-bold text-danger">Welcome To Shoping App</span>
         </div>
-    
+        </div>
+        
          
       </header>
       <section className="mt-4">
